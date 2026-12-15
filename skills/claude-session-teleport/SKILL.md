@@ -3,6 +3,9 @@ name: claude-session-teleport
 description: Use when the user wants to continue a Claude Code chat session on a different machine — "continue this chat on the server", "перенеси сессию на сервер", "продолжим на маке", "teleport this session", "session handoff". Optionally also transfers the project(s) the chat is about. The claude-teleport CLI (preflight / config-delta / copy / rsync) does the work — run preflight first (on the source) so uncommitted/gitignored files aren't silently left behind, then copy the chat and (optionally) the projects.
 ---
 
+**⚠️ Superseded by `agent-sessions teleport`**
+This plugin is frozen; session teleport now lives in the `agent-sessions` plugin (`agent-sessions teleport ...`, skill `session-teleport`).
+
 # claude-session-teleport
 
 Move a live Claude Code chat session — plus, optionally, the files it's

@@ -1,3 +1,6 @@
+**⚠️ Superseded by `agent-sessions teleport`**
+This plugin is frozen; session teleport now lives in the `agent-sessions` plugin (`agent-sessions teleport ...`, skill `session-teleport`).
+
 # claude-session-teleport
 
 Move a **live Claude Code chat session** — plus, optionally, the files it's about —
